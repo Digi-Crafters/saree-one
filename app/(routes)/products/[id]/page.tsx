@@ -1,5 +1,5 @@
-"use client"
-import React from "react";
+"use client";
+import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -14,6 +14,7 @@ interface PageProps {
 const Page = ({ params }: PageProps) => {
   const { id } = params;
   const product = data.products.find((p) => p.slug === id);
+  const [selectedImage, setSelectedImage] = useState(0);
 
   if (!product) {
     return (
@@ -83,7 +84,9 @@ const Page = ({ params }: PageProps) => {
             {product.category}
           </Link>
           <span className="text-gray-400">/</span>
-          <span className="text-[#D4AF37] font-medium truncate">{product.name}</span>
+          <span className="text-[#D4AF37] font-medium truncate">
+            {product.name}
+          </span>
         </motion.nav>
 
         {/* Product Section */}
@@ -95,9 +98,10 @@ const Page = ({ params }: PageProps) => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
           >
+            {/* Main Image */}
             <div className="relative rounded-2xl overflow-hidden bg-gray-100 aspect-square shadow-2xl border-4 border-[#D4AF37]/20">
               <Image
-                src={product.images[0]}
+                src={product.images[selectedImage]}
                 alt={product.name}
                 fill
                 className="object-cover"
@@ -122,20 +126,30 @@ const Page = ({ params }: PageProps) => {
             {/* Thumbnail Gallery */}
             {product.images.length > 1 && (
               <div className="grid grid-cols-4 gap-4">
-                {product.images.slice(1).map((img, index) => (
-                  <motion.div
+                {product.images.map((img, index) => (
+                  <motion.button
                     key={index}
-                    className="relative rounded-lg overflow-hidden bg-gray-100 aspect-square cursor-pointer border-2 border-transparent hover:border-[#D4AF37] transition-colors duration-300"
+                    onClick={() => setSelectedImage(index)}
+                    className={`relative rounded-lg overflow-hidden bg-gray-100 aspect-square cursor-pointer border-2 transition-colors duration-300 ${
+                      selectedImage === index
+                        ? "border-[#D4AF37] scale-105"
+                        : "border-transparent hover:border-[#D4AF37]"
+                    }`}
                     whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
                   >
                     <Image
                       src={img}
-                      alt={`${product.name} view ${index + 2}`}
+                      alt={`${product.name} view ${index + 1}`}
                       fill
                       className="object-cover"
                       sizes="(max-width: 1024px) 25vw, 12.5vw"
                     />
-                  </motion.div>
+                    {/* Active indicator */}
+                    {selectedImage === index && (
+                      <div className="absolute inset-0 bg-[#D4AF37]/20 border-2 border-[#D4AF37] rounded-lg"></div>
+                    )}
+                  </motion.button>
                 ))}
               </div>
             )}
@@ -176,7 +190,9 @@ const Page = ({ params }: PageProps) => {
             </div>
 
             {/* Description */}
-            <p className="text-lg text-gray-600 leading-relaxed">{product.description}</p>
+            <p className="text-lg text-gray-600 leading-relaxed">
+              {product.description}
+            </p>
 
             {/* Material */}
             <div>
@@ -243,27 +259,6 @@ const Page = ({ params }: PageProps) => {
 
             {/* Action Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 pt-6">
-              <motion.button
-                className="flex-1 bg-[#1D5F5F] text-white py-4 rounded-lg font-bold text-lg hover:bg-[#164A54] transition-colors duration-300 shadow-lg flex items-center justify-center gap-3"
-                whileHover={{ scale: 1.02, y: -2 }}
-                whileTap={{ scale: 0.98 }}
-              >
-                <svg
-                  className="w-6 h-6"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
-                  />
-                </svg>
-                Add to Cart
-              </motion.button>
-
               <motion.button
                 className="flex-1 bg-[#D4AF37] text-[#1D5F5F] py-4 rounded-lg font-bold text-lg hover:bg-[#C49B2A] transition-colors duration-300 shadow-lg flex items-center justify-center gap-3"
                 whileHover={{ scale: 1.02, y: -2 }}

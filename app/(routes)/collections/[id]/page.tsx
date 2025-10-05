@@ -355,24 +355,6 @@ const Page = () => {
                         ))}
                       </div>
                     )}
-
-                    {/* Action Buttons */}
-                    <div className="flex gap-2">
-                      <motion.button
-                        className="flex-1 bg-[#1D5F5F] text-white py-2 md:py-3 rounded-lg font-semibold hover:bg-[#164A54] transition-colors duration-300 text-sm"
-                        whileHover={{ scale: 1.02 }}
-                        whileTap={{ scale: 0.98 }}
-                      >
-                        Add to Cart
-                      </motion.button>
-                      <motion.button
-                        className="w-10 md:w-12 bg-[#D4AF37] text-[#1D5F5F] rounded-lg flex items-center justify-center hover:bg-[#C49B2A] transition-colors duration-300"
-                        whileHover={{ scale: 1.05 }}
-                        whileTap={{ scale: 0.95 }}
-                      >
-                        ♡
-                      </motion.button>
-                    </div>
                   </div>
 
                   {/* Royal Corner Accents */}

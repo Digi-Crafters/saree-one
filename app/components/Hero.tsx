@@ -13,7 +13,7 @@ export default function HeroSection() {
         }}></div>
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 mt-8 lg:px-8 py-8 sm:py-12 lg:py-20">
         <div className="grid lg:grid-cols-2 gap-12 items-center min-h-[calc(100vh-6rem)]">
           
           {/* Left Content */}
@@ -51,19 +51,19 @@ export default function HeroSection() {
               transition={{ delay: 0.6, duration: 0.6 }}
             >
               <motion.button
-                className="px-8 py-4 bg-[#D4AF37] text-[#1D5F5F] font-bold text-lg rounded-sm hover:bg-[#C49B2A] transition-all duration-300 shadow-lg w-full sm:w-auto text-center"
+                className="px-6 py-3 bg-[#D4AF37] text-[#1D5F5F] font-bold text-base rounded-sm hover:bg-[#C49B2A] transition-all duration-300 shadow-lg text-center"
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.98 }}
               >
-                Shop Women&#39;s Collection
+                See Collections
               </motion.button>
               
               <motion.button
-                className="px-8 py-4 bg-transparent border-2 border-[#D4AF37] text-[#D4AF37] font-bold text-lg rounded-sm hover:bg-[#D4AF37] hover:text-[#1D5F5F] transition-all duration-300 w-full sm:w-auto text-center"
+                className="px-6 py-3 bg-transparent border-2 border-[#D4AF37] text-[#D4AF37] font-bold text-base rounded-sm hover:bg-[#D4AF37] hover:text-[#1D5F5F] transition-all duration-300 text-center"
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.98 }}
               >
-                Shop Men&#39;s Collection
+                See Products
               </motion.button>
             </motion.div>
 

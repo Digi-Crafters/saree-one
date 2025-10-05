@@ -49,7 +49,7 @@ const Contact = () => {
   return (
     <>
       <section
-        className="py-20 bg-gradient-to-br from-[#1D5F5F] to-[#164A54] relative overflow-hidden"
+        className="py-20 bg-[#1D5F5F] relative overflow-hidden"
         id="contact"
       >
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -65,11 +65,28 @@ const itemVariants = {
 export default function Collections() {
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [hoveredId, setHoveredId] = useState<string | null>(null);
+  const [isMobile, setIsMobile] = useState<boolean>(false);
+
+  React.useEffect(() => {
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+    
+    checkMobile();
+    window.addEventListener('resize', checkMobile);
+    
+    return () => window.removeEventListener('resize', checkMobile);
+  }, []);
 
   const filteredCollections =
     activeCategory === "all"
       ? collections
       : collections.filter((c) => c.category === activeCategory);
+
+  // Show only first 3 collections on mobile
+  const displayCollections = isMobile 
+    ? filteredCollections.slice(0, 3) 
+    : filteredCollections;
 
   return (
     <section className="bg-white py-20 px-4 sm:px-6 lg:px-8" id="collections">
@@ -136,7 +153,7 @@ export default function Collections() {
             exit="hidden"
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
           >
-            {filteredCollections.map((collection) => (
+            {displayCollections.map((collection) => (
               <motion.div
                 key={collection.id}
                 variants={itemVariants}
