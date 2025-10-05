@@ -4,9 +4,11 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Link from 'next/link';
 
+
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [activeHash, setActiveHash] = useState('');
 
   useEffect(() => {
     const handleScroll = () => {
@@ -21,13 +23,21 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Listen for hash changes to set active link
+  useEffect(() => {
+    const updateHash = () => {
+      setActiveHash(window.location.hash || '#collections');
+    };
+    updateHash();
+    window.addEventListener('hashchange', updateHash);
+    return () => window.removeEventListener('hashchange', updateHash);
+  }, []);
+
   const navLinks = [
     { name: 'Collections', href: '#collections' },
-    { name: 'Bridal', href: '#bridal' },
-    { name: 'Women', href: '#women' },
-    { name: 'Men', href: '#men' },
-    { name: 'Accessories', href: '#accessories' },
-    { name: 'About', href: '#about' },
+    { name: 'Featured', href: '#featured' },
+    { name: 'Testimonials', href: '#testimonials' },
+    { name: 'Contact', href: '#contact' },
   ];
 
   return (
@@ -69,27 +79,33 @@ export default function Header() {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
-            {navLinks.map((link, index) => (
-              <motion.a
-                key={link.name}
-                href={link.href}
-                className={`text-base font-normal transition-colors duration-300 relative ${
-                  isScrolled ? 'text-[#1D5F5F]' : 'text-white'
-                }`}
-                initial={{ opacity: 0, y: -20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.1, duration: 0.4 }}
-                whileHover={{ color: '#D4AF37' }}
-              >
-                {link.name}
-                <motion.span
-                  className="absolute -bottom-1 left-0 h-0.5 bg-[#D4AF37]"
-                  initial={{ width: 0 }}
-                  whileHover={{ width: '100%' }}
-                  transition={{ duration: 0.3 }}
-                />
-              </motion.a>
-            ))}
+            {navLinks.map((link, index) => {
+              const isActive = activeHash === link.href;
+              return (
+                <motion.a
+                  key={link.name}
+                  href={link.href}
+                  className={`text-base font-normal transition-colors duration-300 relative ${
+                    isScrolled ? 'text-[#1D5F5F]' : 'text-white'
+                  } ${isActive ? 'font-semibold' : ''}`}
+                  initial={{ opacity: 0, y: -20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: index * 0.1, duration: 0.4 }}
+                  style={isActive ? {} : {}}
+                  whileHover={isActive ? {} : { color: '#D4AF37' }}
+                >
+                  {link.name}
+                  {!isActive && (
+                    <motion.span
+                      className="absolute -bottom-1 left-0 h-0.5 bg-[#D4AF37]"
+                      initial={{ width: 0 }}
+                      whileHover={{ width: '100%' }}
+                      transition={{ duration: 0.3 }}
+                    />
+                  )}
+                </motion.a>
+              );
+            })}
           </nav>
 
           {/* Right Side - Book Appointment */}
