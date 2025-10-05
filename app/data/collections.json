@@ -1,0 +1,84 @@
+{
+  "collections": [
+    {
+      "id": "bridal-women",
+      "name": "Bridal Wear - Women",
+      "slug": "bridal-women",
+      "description": "Exquisite bridal lehengas, sarees, and gowns for the modern bride",
+      "image": "https://i.pinimg.com/736x/e3/47/53/e34753ebea15af85838686bdefb57170.jpg",
+      "category": "bridal",
+      "featured": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "bridal-men",
+      "name": "Bridal Wear - Men",
+      "slug": "bridal-men",
+      "description": "Royal sherwanis, suits, and traditional wear for the groom",
+      "image": "https://images.unsplash.com/photo-1592578408865-75cf0aac8397?w=500&h=600&fit=crop",
+      "category": "bridal",
+      "featured": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "sarees",
+      "name": "Saree Collection",
+      "slug": "sarees",
+      "description": "Traditional and contemporary sarees for every occasion",
+      "image": "https://i.pinimg.com/originals/d3/39/a3/d339a357de6a347667bb98570831edbf.jpg",
+      "category": "women",
+      "featured": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "kurtas-women",
+      "name": "Kurtas & Suits - Women",
+      "slug": "kurtas-women",
+      "description": "Elegant kurtas, suits, and ethnic wear for women",
+      "image": "https://i.pinimg.com/736x/c3/b6/fb/c3b6fb4bd8501171be464531eb5e485d.jpg",
+      "category": "women",
+      "featured": false,
+      "sortOrder": 4
+    },
+    {
+      "id": "kurtas-men",
+      "name": "Kurtas - Men",
+      "slug": "kurtas-men",
+      "description": "Traditional and modern kurtas for men",
+      "image": "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=500&h=600&fit=crop",
+      "category": "men",
+      "featured": false,
+      "sortOrder": 5
+    },
+    {
+      "id": "dupattas",
+      "name": "Dupattas & Stoles",
+      "slug": "dupattas",
+      "description": "Beautiful dupattas and stoles to complement your outfit",
+      "image": "https://images.unsplash.com/photo-1585487000127-1a3daba5c163?w=500&h=600&fit=crop",
+      "category": "accessories",
+      "featured": false,
+      "sortOrder": 6
+    },
+    {
+      "id": "jewelry",
+      "name": "Traditional Jewelry",
+      "slug": "jewelry",
+      "description": "Handcrafted jewelry to complete your ethnic look",
+      "image": "https://images.unsplash.com/photo-1599643478510-a349f70fcf42?w=500&h=600&fit=crop",
+      "category": "accessories",
+      "featured": false,
+      "sortOrder": 7
+    },
+    {
+      "id": "festive",
+      "name": "Festive Collection",
+      "slug": "festive",
+      "description": "Special occasion wear for festivals and celebrations",
+      "image": "https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?w=500&h=600&fit=crop",
+      "category": "women",
+      "featured": true,
+      "sortOrder": 8
+    }
+  ]
+}

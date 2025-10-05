@@ -1,0 +1,182 @@
+{
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "Royal Red Bridal Lehenga",
+      "slug": "royal-red-bridal-lehenga",
+      "description": "Exquisite red bridal lehenga with intricate zari work and stone embellishments. Perfect for the modern bride.",
+      "price": 45999,
+      "originalPrice": 59999,
+      "currency": "INR",
+      "collectionId": "bridal-women",
+      "category": "bridal",
+      "gender": "women",
+      "images": [
+        "https://i.pinimg.com/736x/e3/47/53/e34753ebea15af85838686bdefb57170.jpg",
+        "https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?w=500&h=600&fit=crop"
+      ],
+      "sizes": ["S", "M", "L", "XL", "Custom"],
+      "colors": ["Red", "Maroon", "Burgundy"],
+      "material": "Silk with Zari Work",
+      "features": ["Hand Embroidered", "Stone Work", "Custom Sizing Available"],
+      "inStock": true,
+      "isFeatured": true,
+      "tags": ["bridal", "lehenga", "premium", "wedding"]
+    },
+    {
+      "id": "prod-002",
+      "name": "Embroidered Silk Saree",
+      "slug": "embroidered-silk-saree",
+      "description": "Pure silk saree with traditional embroidery and golden border. Ideal for weddings and special occasions.",
+      "price": 12999,
+      "originalPrice": 15999,
+      "currency": "INR",
+      "collectionId": "sarees",
+      "category": "sarees",
+      "gender": "women",
+      "images": [
+        "https://i.pinimg.com/originals/d3/39/a3/d339a357de6a347667bb98570831edbf.jpg",
+        "https://images.unsplash.com/photo-1585487000127-1a3daba5c163?w=500&h=600&fit=crop"
+      ],
+      "sizes": ["One Size"],
+      "colors": ["Blue", "Green", "Pink", "Purple"],
+      "material": "Pure Silk",
+      "features": ["Golden Border", "Hand Embroidery", "Blouse Piece Included"],
+      "inStock": true,
+      "isFeatured": true,
+      "tags": ["saree", "silk", "traditional", "embroidery"]
+    },
+    {
+      "id": "prod-003",
+      "name": "Designer Kurta Set",
+      "slug": "designer-kurta-set",
+      "description": "Elegant designer kurta with printed dupatta and fitted trousers. Perfect for festive occasions.",
+      "price": 5999,
+      "originalPrice": 7999,
+      "currency": "INR",
+      "collectionId": "kurtas-women",
+      "category": "kurtas",
+      "gender": "women",
+      "images": [
+        "https://i.pinimg.com/736x/c3/b6/fb/c3b6fb4bd8501171be464531eb5e485d.jpg"
+      ],
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["White", "Black", "Navy Blue", "Maroon"],
+      "material": "Cotton Silk",
+      "features": ["Printed Dupatta", "Comfort Fit", "Ready to Wear"],
+      "inStock": true,
+      "isFeatured": false,
+      "tags": ["kurta", "designer", "festive", "cotton"]
+    },
+    {
+      "id": "prod-004",
+      "name": "Royal Sherwani Set",
+      "slug": "royal-sherwani-set",
+      "description": "Traditional sherwani for the groom with intricate embroidery and matching accessories.",
+      "price": 34999,
+      "originalPrice": 42999,
+      "currency": "INR",
+      "collectionId": "bridal-men",
+      "category": "bridal",
+      "gender": "men",
+      "images": [
+        "https://images.unsplash.com/photo-1592578408865-75cf0aac8397?w=500&h=600&fit=crop"
+      ],
+      "sizes": ["M", "L", "XL", "XXL", "Custom"],
+      "colors": ["Ivory", "Gold", "Cream", "White"],
+      "material": "Brocade with Silk",
+      "features": ["Hand Embroidery", "Matching Accessories", "Custom Tailoring"],
+      "inStock": true,
+      "isFeatured": true,
+      "tags": ["sherwani", "bridal", "groom", "premium"]
+    },
+    {
+      "id": "prod-005",
+      "name": "Men's Traditional Kurta",
+      "slug": "mens-traditional-kurta",
+      "description": "Comfortable and stylish kurta for men, perfect for daily wear and casual occasions.",
+      "price": 2999,
+      "originalPrice": 3999,
+      "currency": "INR",
+      "collectionId": "kurtas-men",
+      "category": "kurtas",
+      "gender": "men",
+      "images": [
+        "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=500&h=600&fit=crop"
+      ],
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": ["White", "Blue", "Black", "Grey"],
+      "material": "Pure Cotton",
+      "features": ["Comfort Fit", "Easy Care", "Breathable Fabric"],
+      "inStock": true,
+      "isFeatured": false,
+      "tags": ["kurta", "men", "cotton", "casual"]
+    },
+    {
+      "id": "prod-006",
+      "name": "Embroidered Dupatta",
+      "slug": "embroidered-dupatta",
+      "description": "Beautifully embroidered dupatta to complement your ethnic wear. Available in various colors.",
+      "price": 1999,
+      "originalPrice": 2999,
+      "currency": "INR",
+      "collectionId": "dupattas",
+      "category": "accessories",
+      "gender": "women",
+      "images": [
+        "https://images.unsplash.com/photo-1585487000127-1a3daba5c163?w=500&h=600&fit=crop"
+      ],
+      "sizes": ["Standard"],
+      "colors": ["Pink", "Blue", "Green", "Yellow", "Multicolor"],
+      "material": "Chiffon with Embroidery",
+      "features": ["Hand Embroidery", "Light Weight", "Versatile"],
+      "inStock": true,
+      "isFeatured": false,
+      "tags": ["dupatta", "accessory", "embroidery", "chiffon"]
+    },
+    {
+      "id": "prod-007",
+      "name": "Temple Jewelry Set",
+      "slug": "temple-jewelry-set",
+      "description": "Traditional temple jewelry set with antique finish, perfect for bridal and festive wear.",
+      "price": 8999,
+      "originalPrice": 11999,
+      "currency": "INR",
+      "collectionId": "jewelry",
+      "category": "accessories",
+      "gender": "women",
+      "images": [
+        "https://images.unsplash.com/photo-1599643478510-a349f70fcf42?w=500&h=600&fit=crop"
+      ],
+      "sizes": ["Adjustable"],
+      "colors": ["Gold", "Silver"],
+      "material": "Brass with Gold Plating",
+      "features": ["Antique Finish", "Traditional Design", "Complete Set"],
+      "inStock": true,
+      "isFeatured": true,
+      "tags": ["jewelry", "temple", "bridal", "accessories"]
+    },
+    {
+      "id": "prod-008",
+      "name": "Festive Anarkali Suit",
+      "slug": "festive-anarkali-suit",
+      "description": "Stunning Anarkali suit with intricate work, perfect for festivals and celebrations.",
+      "price": 8999,
+      "originalPrice": 11999,
+      "currency": "INR",
+      "collectionId": "festive",
+      "category": "kurtas",
+      "gender": "women",
+      "images": [
+        "https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?w=500&h=600&fit=crop"
+      ],
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Pink", "Purple", "Blue", "Green"],
+      "material": "Georgette with Embroidery",
+      "features": ["Floor Length", "Churidar Included", "Heavy Embroidery"],
+      "inStock": true,
+      "isFeatured": false,
+      "tags": ["anarkali", "festive", "party-wear", "embroidery"]
+    }
+  ]
+}
